@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#07070c">
+  <title>Amadeus — AI music generator for iPhone</title>
+  <meta name="description" content="Make songs with AI vocals, lyrics and cover art on your iPhone, even offline. Hear samples, explore 309 styles and start with five free songs.">
+  <meta property="og:title" content="Amadeus — AI music generator for iPhone">
+  <meta property="og:description" content="Make songs with AI vocals, lyrics and cover art on your iPhone, even offline. Hear samples, explore 309 styles and start with five free songs.">
+  <link rel="icon" type="image/png" href="assets/icon.png">
+  <link rel="apple-touch-icon" href="assets/icon.png">
+  <link rel="preload" as="font" type="font/woff2" href="assets/manrope.woff2" crossorigin>
+  <link rel="stylesheet" href="site.css">
+  <script defer src="site.js"></script>
+  <script defer src="player.js"></script>
+</head>
+<body class="index" id="overview">
+<a class="skip" href="#main">Skip to content</a>
+<header class="shell top">
+  <a class="brand" href="index.html" aria-label="Amadeus home"><img src="assets/icon.png" alt="" width="40" height="40">Amadeus</a>
+  <nav id="nav" aria-label="Main">
+    <a href="#overview" aria-current="page">Overview</a>
+    <a href="#features">Features</a>
+    <a href="#plans">Plans</a>
+    <a href="privacy.html">Privacy</a>
+  </nav>
+  <a class="support-link" href="support.html"><svg class="ic headset" aria-hidden="true" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 15v-3a9 9 0 0 1 18 0v3"/><rect x="3" y="12" width="5" height="9" rx="2"/><rect x="16" y="12" width="5" height="9" rx="2"/></svg>Support</a>
+  <button type="button" id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu" hidden><span></span><span></span></button>
+</header>
+<main id="main">
+<section class="hero shell" aria-labelledby="hero-title">
+  <img class="hero-art" src="assets/amadeus.jpg" width="1536" height="1024" fetchpriority="high" alt="">
+  <div class="intro">
+    <p class="label"><svg class="ic wave" aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-8v6" stroke-width="2.5"/></svg> AI music generator</p>
+    <h1 id="hero-title">Make music.<br><em>Anywhere.</em></h1>
+    <p class="lead">Turn your ideas and lyrics into full songs with AI vocals and cover art. Right on your iPhone, even offline.</p>
+    <div class="actions">
+      <button class="button primary toggle" type="button" hidden><svg class="ic play" aria-hidden="true" viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4.8a1.2 1.2 0 0 1 1.8-1l12 7.2a1.2 1.2 0 0 1 0 2l-12 7.2a1.2 1.2 0 0 1-1.8-1Z" stroke="none"/></svg><svg class="ic pause" aria-hidden="true" viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="5" d="M7 5v14m10-14v14" stroke-linecap="butt"/></svg><span>Play demo</span></button>
+      <a class="button secondary" href="#features">Explore features</a>
+    </div>
+  </div>
+</section>
+<section aria-label="Songs made with Amadeus" class="shell player" id="demos">
+  <div class="track">
+    <img id="art" width="64" height="64" alt="" src="assets/city.jpg">
+    <div aria-live="polite" aria-atomic="true"><h2 id="track">City Lights</h2><p id="genre">Synth-pop</p></div>
+  </div>
+  <audio id="audio" controls preload="metadata" src="assets/city.m4a">Listen to <a href="assets/city.m4a">City Lights</a>.</audio>
+  <div class="transport" hidden>
+    <button id="prev" aria-label="Previous sample"><svg class="ic previous" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><g transform="translate(24 0) scale(-1 1)"><path fill="currentColor" d="M4 5a.9.9 0 0 1 1.5-.8L16 11a1.2 1.2 0 0 1 0 2L5.5 19.8A.9.9 0 0 1 4 19Z" stroke="none"/><path d="M19 5v14" stroke-width="3"/></g></svg></button>
+    <button class="toggle" aria-label="Play sample"><svg class="ic play" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M6 4.8a1.2 1.2 0 0 1 1.8-1l12 7.2a1.2 1.2 0 0 1 0 2l-12 7.2a1.2 1.2 0 0 1-1.8-1Z" stroke="none"/></svg><svg class="ic pause" aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path stroke-width="5" d="M7 5v14m10-14v14" stroke-linecap="butt"/></svg></button>
+    <button id="next" aria-label="Next sample"><svg class="ic next" aria-hidden="true" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path fill="currentColor" d="M4 5a.9.9 0 0 1 1.5-.8L16 11a1.2 1.2 0 0 1 0 2L5.5 19.8A.9.9 0 0 1 4 19Z" stroke="none"/><path d="M19 5v14" stroke-width="3"/></svg></button>
+  </div>
+  <div class="timeline" hidden>
+    <span id="elapsed">0:00</span>
+    <div class="seek">
+      <div id="bars" aria-hidden="true"></div>
+      <input type="range" id="seek" min="0" max="30" value="0" step=".1" aria-label="Playback position">
+    </div>
+    <span id="duration">0:30</span>
+  </div>
+  <div class="volume" hidden>
+    <button aria-label="Mute" id="mute"><svg class="ic volume" aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 4-6 5H2v6h3l6 5z" fill="currentColor" stroke-width="1.4"/><path d="M15.3 8.2a5.8 5.8 0 0 1 0 7.6m3-10.5a9.6 9.6 0 0 1 0 13.4"/></svg><svg class="ic muted" aria-hidden="true" viewBox="0 0 24 24" width="21" height="21" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m11 4-6 5H2v6h3l6 5z" fill="currentColor" stroke-width="1.4"/><path d="m16 9 6 6m0-6-6 6"/></svg></button>
+    <input id="volume" aria-label="Volume" type="range" min="0" max="100" value="80">
+  </div>
+  <p id="audio-message" role="status" hidden></p>
+</section>
+<section id="features" class="shell features" aria-labelledby="tour-title">
+  <div class="tour">
+    <p class="label">Inside Amadeus</p>
+    <h2 id="tour-title">From first line<br>to <em>final track.</em></h2>
+    <div class="steps">
+      <details name="tour" data-image="assets/01-Create.png" data-alt="Song idea with Pop and Electronic styles, female vocals and a four-minute target" open>
+        <summary><svg class="ic spark" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4c1 7 2 8 9 9-7 1-8 2-9 9-1-7-2-8-9-9 7-1 8-2 9-9Z"/><path d="M19 1v6m-3-3h6"/></svg>Start with an idea</summary>
+        <p>Describe a scene or paste your lyrics. A photo, a melody you hum, or an audio clip can help set the mood. Choose a voice or go instrumental.</p>
+      </details>
+      <details name="tour" data-image="assets/08-Styles.png" data-alt="Searchable styles and favorite genres in Amadeus">
+        <summary><svg class="ic sliders" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h3m5 0h10M3 17h10m5 0h3"/><circle cx="8.5" cy="7" r="2.5"/><circle cx="15.5" cy="17" r="2.5"/></svg>Blend two styles</summary>
+        <p>Pair any two of 309 styles, from dream pop to nu metal. Pick your tempo, energy and target key, or leave the controls on Auto.</p>
+      </details>
+      <details name="tour" data-image="assets/04-Album.png" data-alt="A four-track album called Pacific After Dark in the album editor">
+        <summary><svg class="ic disc" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9.5"/><circle cx="12" cy="12" r="2"/><path d="M6 12a6 6 0 0 1 6-6m0 12a6 6 0 0 0 6-6"/></svg>Create a whole album</summary>
+        <p>Start with a prompt or a song from your library. Plan 2 to 12 tracks, with a shared sound and a different idea for each.</p>
+      </details>
+      <details name="tour" data-image="assets/05-Remix.png" data-alt="Remix controls blending 20 percent original audio with electronic music">
+        <summary><svg class="ic wave" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M2 10v4m5-8v12m5-16v20m5-15v10m5-8v6" stroke-width="2.5"/></svg>Remix a track</summary>
+        <p>Give a song from your library a new groove. Change the genre and choose how much of the original recording to keep. Amadeus saves the remix as a separate track.</p>
+      </details>
+      <details name="tour" data-image="assets/02-Player.png" data-alt="Half Past Midnight playing in Amadeus with generated cover art">
+        <summary><svg class="ic music" aria-hidden="true" viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 17V6l12-3v11M9 10l12-3"/><ellipse cx="6" cy="17.5" rx="3" ry="2.5"/><ellipse cx="18" cy="14.5" rx="3" ry="2.5"/></svg>Listen and share</summary>
+        <p>Read along with the lyrics, play an album with your screen locked, or share a video with cover art. Export WAV for editing or M4A for a smaller file.</p>
+      </details>
+    </div>
+  </div>
+  <div class="demo-screen"><div class="frame"><img id="screen" loading="lazy" src="assets/01-Create.png" width="720" height="1564" alt="Song idea with Pop and Electronic styles, female vocals and a four-minute target"></div></div>
+</section>
+<section id="plans" class="shell plans" aria-labelledby="plans-title">
+  <div><p class="label">Plans</p><h2 id="plans-title">Your first five<br>songs are <em>free.</em></h2>
+  <p>No sign-up or trial. Only AI songs saved successfully count toward the five included on your device.</p>
+  </div>
+  <div class="offers">
+    <h3>Amadeus Unlimited</h3>
+    <p>Keep creating with a monthly or annual subscription, or buy Lifetime once. Each plan unlocks unlimited AI song generation.</p>
+    <p>Open <strong>Profile → Plans &amp; purchases</strong> in Amadeus to see local prices, buy a plan or restore a purchase.</p>
+    <p>Playback, synth previews and exports stay free.</p>
+    <a class="text-link" href="terms.html#purchases">Plan and renewal details</a>
+  </div>
+</section>
+</main>
+<footer class="shell">
+  <a class="brand" href="index.html" aria-label="Amadeus home"><img src="assets/icon.png" alt="" width="40" height="40">Amadeus</a>
+  <small>© 2026 Amadeus</small>
+  <nav aria-label="Footer">
+    <a href="support.html">Support</a>
+    <a href="privacy.html">Privacy policy</a>
+    <a href="terms.html">Terms of use</a>
+  </nav>
+</footer>
+</body>
+</html>
